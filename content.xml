@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260520000208KEVZEA</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260520000208CV9F8Y</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Exploramos el agua en la Tierra</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Juan Torremocha Rodríguez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SITUACIÓN DE APRENDIZAJE SOBRE EL CICLO DEL AGUA DESTINADA A UN ALUMNADO DE 3º DE PRIMARIA.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779225491603</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpd4x3kj-jzb3s7b5v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd4x3kj-jzb3s7b5v</odePageId>
+      <odeBlockId>block-1779214285240-uxhzd3adz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd4x3kj-jzb3s7b5v</odePageId>
+          <odeBlockId>block-1779214285240-uxhzd3adz</odeBlockId>
+          <odeIdeviceId>idevice-1779214285235-38m8xvtsy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/ChatGPT Image 19 may 2026, 20_10_37.png" width="1086" height="1448" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214285235-38m8xvtsy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/ChatGPT Image 19 may 2026, 20_10_37.png\" width=\"1086\" height=\"1448\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd4x3kn-kzz34un7n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y Descripción del Proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y Descripción del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y Descripción del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y Descripción del Proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd4x3kn-kzz34un7n</odePageId>
+      <odeBlockId>block-1779214322481-nyrbvwcab</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd4x3kn-kzz34un7n</odePageId>
+          <odeBlockId>block-1779214322481-nyrbvwcab</odeBlockId>
+          <odeIdeviceId>idevice-1779214322474-v26pra6rb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #236fa1;">Título del proyecto</span><br />“Exploramos el agua en la Tierra: investigamos, creamos y compartimos”</p>
+<p><br /><span style="color: #236fa1;">Centro de interés o temática</span><br />El proyecto gira en torno al agua en la Tierra, incluyendo:</p>
+<p>El ciclo del agua<br />Las aguas marinas<br />Los ríos y otras aguas continentales<br />La importancia del agua para la vida<br />Se integra el uso de tecnologías digitales y el trabajo cooperativo como ejes metodológicos.</p>
+<p><br /><span style="color: #236fa1;">Nivel al que va dirigido</span><br />3º de Educación Primaria</p>
+<p><br /><span style="color: #236fa1;">Temporalización aproximada</span><br />Entre 2 y 3 semanas (aproximadamente 8–10 sesiones)</p>
+<p><br /><span style="color: #236fa1;">Materia o materias implicadas</span><br />Conocimiento del Medio Natural, Social y Cultural (principal)<br />Lengua Castellana (expresión oral y escrita)<br />Competencia Digital (transversal)</p>
+<p><span style="color: #236fa1;">Idioma</span><br />Español</p>
+<p><span style="color: #236fa1;">Descripción general del aprendizaje</span><br />A través de este proyecto, se pretende que el alumnado:</p>
+<p>Comprenda los elementos fundamentales relacionados con el agua en la Tierra<br />Investigue información utilizando herramientas digitales<br />Desarrolle habilidades de selección y síntesis de información<br />Trabaje de forma cooperativa en pequeños grupos<br />Cree una presentación digital (Canva u otra herramienta)<br />Exponga oralmente sus aprendizajes al grupo clase<br />El alumnado pasará de un rol pasivo a un papel activo, convirtiéndose en protagonista de su propio aprendizaje mediante la investigación, la creación de contenidos y la exposición.</p>
+<p><br /><span style="color: #236fa1;">Justificación (basada en la rutina de pensamiento)</span><br />Este proyecto se fundamenta directamente en las conclusiones extraídas de la experiencia previa reflejada en la rutina de pensamiento:</p>
+<p>1. Motivación del alumnado<br />Según la experiencia, el uso de tecnologías digitales aumentó significativamente la motivación del alumnado. Por ello, este proyecto mantiene:</p>
+<p>Uso de herramientas digitales (Canva u otras)<br />Actividades prácticas y activas<br />Esto responde a la necesidad detectada de aprovechar el interés del alumnado por la tecnología para favorecer el aprendizaje significativo.</p>
+<p>2. Aprendizaje activo y significativo<br />En la experiencia previa, el alumnado aprendió mejor al:</p>
+<p>Investigar por sí mismo<br />Tener que explicar lo aprendido<br />Por ello, este proyecto se basa en:</p>
+<p>Aprendizaje por investigación<br />Elaboración de producto final (presentación)<br />Exposición oral<br />Esto garantiza una mayor interiorización de los contenidos.</p>
+<p>3. Trabajo cooperativo<br />Se observó que el trabajo en grupo:</p>
+<p>Favoreció la convivencia<br />Ayudó a superar dificultades (especialmente tecnológicas)<br />Por tanto, el proyecto incluye:</p>
+<p>Organización en grupos<br />Tareas compartidas<br />Toma de decisiones conjunta<br />Esto responde a la necesidad de apoyar la diversidad del alumnado y fomentar habilidades sociales.</p>
+<p>4. Desarrollo de la competencia digital<br />La rutina evidencia:</p>
+<p>Dificultades iniciales en el uso de herramientas digitales<br />Necesidad de guía docente<br />Por ello, el proyecto:</p>
+<p>Introduce el uso de herramientas digitales de forma guiada<br />Plantea una progresión en el uso de la tecnología<br />Esto permite un desarrollo realista y progresivo de la competencia digital.</p>
+<p>5. Rol del docente<br />Se detecta que el docente actúa como:</p>
+<p>Guía constante<br />Facilitador del aprendizaje<br />En este proyecto se mantiene este enfoque, ya que el alumnado:</p>
+<p>Necesita acompañamiento<br />Está en proceso de autonomía<br />Esto garantiza un aprendizaje seguro y estructurado.</p>
+<p>6. Mejora de la práctica docente<br />A partir de la experiencia:</p>
+<p>Se confirma que el uso de metodologías activas es positivo<br />Se reconoce la necesidad de seguir implementándolas<br />Por ello, este proyecto:</p>
+<p>Consolida el uso de metodologías activas<br />Sirve como base para futuras situaciones de aprendizaje</p>
+<p><span style="color: #236fa1;">Conclusión</span><br />Este proyecto responde directamente a las necesidades detectadas en la práctica docente previa, potenciando:</p>
+<p>La motivación del alumnado<br />El uso educativo de la tecnología<br />El aprendizaje cooperativo<br />La adquisición significativa de contenidos<br />Se trata de una propuesta coherente, realista y alineada con la experiencia previa, que busca mejorar tanto el aprendizaje del alumnado como la práctica docente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214322474-v26pra6rb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #236fa1;\">Título del proyecto</span><br />“Exploramos el agua en la Tierra: investigamos, creamos y compartimos”</p>\n<p><br /><span style=\"color: #236fa1;\">Centro de interés o temática</span><br />El proyecto gira en torno al agua en la Tierra, incluyendo:</p>\n<p>El ciclo del agua<br />Las aguas marinas<br />Los ríos y otras aguas continentales<br />La importancia del agua para la vida<br />Se integra el uso de tecnologías digitales y el trabajo cooperativo como ejes metodológicos.</p>\n<p><br /><span style=\"color: #236fa1;\">Nivel al que va dirigido</span><br />3º de Educación Primaria</p>\n<p><br /><span style=\"color: #236fa1;\">Temporalización aproximada</span><br />Entre 2 y 3 semanas (aproximadamente 8–10 sesiones)</p>\n<p><br /><span style=\"color: #236fa1;\">Materia o materias implicadas</span><br />Conocimiento del Medio Natural, Social y Cultural (principal)<br />Lengua Castellana (expresión oral y escrita)<br />Competencia Digital (transversal)</p>\n<p><span style=\"color: #236fa1;\">Idioma</span><br />Español</p>\n<p><span style=\"color: #236fa1;\">Descripción general del aprendizaje</span><br />A través de este proyecto, se pretende que el alumnado:</p>\n<p>Comprenda los elementos fundamentales relacionados con el agua en la Tierra<br />Investigue información utilizando herramientas digitales<br />Desarrolle habilidades de selección y síntesis de información<br />Trabaje de forma cooperativa en pequeños grupos<br />Cree una presentación digital (Canva u otra herramienta)<br />Exponga oralmente sus aprendizajes al grupo clase<br />El alumnado pasará de un rol pasivo a un papel activo, convirtiéndose en protagonista de su propio aprendizaje mediante la investigación, la creación de contenidos y la exposición.</p>\n<p><br /><span style=\"color: #236fa1;\">Justificación (basada en la rutina de pensamiento)</span><br />Este proyecto se fundamenta directamente en las conclusiones extraídas de la experiencia previa reflejada en la rutina de pensamiento:</p>\n<p>1. Motivación del alumnado<br />Según la experiencia, el uso de tecnologías digitales aumentó significativamente la motivación del alumnado. Por ello, este proyecto mantiene:</p>\n<p>Uso de herramientas digitales (Canva u otras)<br />Actividades prácticas y activas<br />Esto responde a la necesidad detectada de aprovechar el interés del alumnado por la tecnología para favorecer el aprendizaje significativo.</p>\n<p>2. Aprendizaje activo y significativo<br />En la experiencia previa, el alumnado aprendió mejor al:</p>\n<p>Investigar por sí mismo<br />Tener que explicar lo aprendido<br />Por ello, este proyecto se basa en:</p>\n<p>Aprendizaje por investigación<br />Elaboración de producto final (presentación)<br />Exposición oral<br />Esto garantiza una mayor interiorización de los contenidos.</p>\n<p>3. Trabajo cooperativo<br />Se observó que el trabajo en grupo:</p>\n<p>Favoreció la convivencia<br />Ayudó a superar dificultades (especialmente tecnológicas)<br />Por tanto, el proyecto incluye:</p>\n<p>Organización en grupos<br />Tareas compartidas<br />Toma de decisiones conjunta<br />Esto responde a la necesidad de apoyar la diversidad del alumnado y fomentar habilidades sociales.</p>\n<p>4. Desarrollo de la competencia digital<br />La rutina evidencia:</p>\n<p>Dificultades iniciales en el uso de herramientas digitales<br />Necesidad de guía docente<br />Por ello, el proyecto:</p>\n<p>Introduce el uso de herramientas digitales de forma guiada<br />Plantea una progresión en el uso de la tecnología<br />Esto permite un desarrollo realista y progresivo de la competencia digital.</p>\n<p>5. Rol del docente<br />Se detecta que el docente actúa como:</p>\n<p>Guía constante<br />Facilitador del aprendizaje<br />En este proyecto se mantiene este enfoque, ya que el alumnado:</p>\n<p>Necesita acompañamiento<br />Está en proceso de autonomía<br />Esto garantiza un aprendizaje seguro y estructurado.</p>\n<p>6. Mejora de la práctica docente<br />A partir de la experiencia:</p>\n<p>Se confirma que el uso de metodologías activas es positivo<br />Se reconoce la necesidad de seguir implementándolas<br />Por ello, este proyecto:</p>\n<p>Consolida el uso de metodologías activas<br />Sirve como base para futuras situaciones de aprendizaje</p>\n<p><span style=\"color: #236fa1;\">Conclusión</span><br />Este proyecto responde directamente a las necesidades detectadas en la práctica docente previa, potenciando:</p>\n<p>La motivación del alumnado<br />El uso educativo de la tecnología<br />El aprendizaje cooperativo<br />La adquisición significativa de contenidos<br />Se trata de una propuesta coherente, realista y alineada con la experiencia previa, que busca mejorar tanto el aprendizaje del alumnado como la práctica docente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd4x3kp-sxzzz3j1r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales y derechos digitales </pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y derechos digitales </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y derechos digitales </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd4x3kp-sxzzz3j1r</odePageId>
+      <odeBlockId>block-1779214668131-5er12ur0g</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd4x3kp-sxzzz3j1r</odePageId>
+          <odeBlockId>block-1779214668131-5er12ur0g</odeBlockId>
+          <odeIdeviceId>idevice-1779214668128-a5yscvriu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Tarea 2.3. Juan Torremocha.png" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214668128-a5yscvriu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Tarea 2.3. Juan Torremocha.png\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpd4x3kr-27p0ukv59</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto Final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpd4x3kr-27p0ukv59</odePageId>
+      <odeBlockId>block-1779214867448-ey47d2kja</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpd4x3kr-27p0ukv59</odePageId>
+          <odeBlockId>block-1779214867448-ey47d2kja</odeBlockId>
+          <odeIdeviceId>idevice-1779214867438-nd20ub5l8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #236fa1;">PRODUCTO FINAL </span></p>
+<p>Para terminar esta situación de aprendizaje, vais a hacer un trabajo muy especial. En grupo, crearéis una presentación en Canva donde explicaréis todo lo que habéis aprendido sobre el agua en la Tierra. Podréis incluir imágenes, dibujos y textos sencillos para que se entienda muy bien.</p>
+<p>Después, cada grupo hará una exposición oral delante de la clase, explicando su presentación. No hace falta sabérselo de memoria, pero sí hablar claro, participar todos y demostrar lo que habéis aprendido.</p>
+<p>¡Seguro que lo vais a hacer genial y aprenderemos mucho unos de otros! 💧</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214867438-nd20ub5l8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #236fa1;\">PRODUCTO FINAL </span></p>\n<p>Para terminar esta situación de aprendizaje, vais a hacer un trabajo muy especial. En grupo, crearéis una presentación en Canva donde explicaréis todo lo que habéis aprendido sobre el agua en la Tierra. Podréis incluir imágenes, dibujos y textos sencillos para que se entienda muy bien.</p>\n<p>Después, cada grupo hará una exposición oral delante de la clase, explicando su presentación. No hace falta sabérselo de memoria, pero sí hablar claro, participar todos y demostrar lo que habéis aprendido.</p>\n<p>¡Seguro que lo vais a hacer genial y aprenderemos mucho unos de otros! 💧</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779225560560-lo3cpqkea</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779225560560-lo3cpqkea</odePageId>
+      <odeBlockId>block-1779225562697-a3pcdx4nw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779225560560-lo3cpqkea</odePageId>
+          <odeBlockId>block-1779225562697-a3pcdx4nw</odeBlockId>
+          <odeIdeviceId>idevice-1779225562694-jx9o3yfrs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #236fa1;">GUÍA DIDÁCTICA PARA EL PROFESORADO:</span></p>
+<p>En esta guía didáctica se recoge la planificación completa del proyecto, incluyendo los objetivos, contenidos, actividades y el producto final que el alumnado deberá elaborar. Además, se detallan las orientaciones metodológicas y los recursos necesarios para llevar a cabo la situación de aprendizaje de manera efectiva.</p>
+<p>Para facilitar la evaluación, se ha elaborado un documento específico donde se establece la relación entre los criterios de evaluación y las diferentes actividades propuestas a lo largo del proyecto. Este recurso permite comprobar de forma clara qué se evalúa en cada tarea y cómo se vincula con los aprendizajes esperados.</p>
+<p>Puedes consultar esta relación a través del siguiente enlace: <a href="https://docs.google.com/document/d/1FmTEIgsG5qWoNltN7Oauw-QiCwHUITlveyb9tZtelco/edit?usp=sharing">https://docs.google.com/document/d/1FmTEIgsG5qWoNltN7Oauw-QiCwHUITlveyb9tZtelco/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779225562694-jx9o3yfrs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #236fa1;\">GUÍA DIDÁCTICA PARA EL PROFESORADO:</span></p>\n<p>En esta guía didáctica se recoge la planificación completa del proyecto, incluyendo los objetivos, contenidos, actividades y el producto final que el alumnado deberá elaborar. Además, se detallan las orientaciones metodológicas y los recursos necesarios para llevar a cabo la situación de aprendizaje de manera efectiva.</p>\n<p>Para facilitar la evaluación, se ha elaborado un documento específico donde se establece la relación entre los criterios de evaluación y las diferentes actividades propuestas a lo largo del proyecto. Este recurso permite comprobar de forma clara qué se evalúa en cada tarea y cómo se vincula con los aprendizajes esperados.</p>\n<p>Puedes consultar esta relación a través del siguiente enlace: <a href=\"https://docs.google.com/document/d/1FmTEIgsG5qWoNltN7Oauw-QiCwHUITlveyb9tZtelco/edit?usp=sharing\">https://docs.google.com/document/d/1FmTEIgsG5qWoNltN7Oauw-QiCwHUITlveyb9tZtelco/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779226243976-9bxhmtrcg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tareas a realizar</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas a realizar</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779226243976-9bxhmtrcg</odePageId>
+      <odeBlockId>block-1779226246811-bgia4vrs7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779226243976-9bxhmtrcg</odePageId>
+          <odeBlockId>block-1779226246811-bgia4vrs7</odeBlockId>
+          <odeIdeviceId>idevice-1779226246809-9xdejzqeh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #236fa1;">ORGANIZACIÓN DE LAS TAREAS A REALIZAR POR EL ALUMNADO:</span></p>
+<p>Para conseguir nuestro producto final, vamos a organizarnos muy bien paso a paso. Aquí tenéis una propuesta de organización de tareas:</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779226246809-9xdejzqeh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #236fa1;\">ORGANIZACIÓN DE LAS TAREAS A REALIZAR POR EL ALUMNADO:</span></p>\n<p>Para conseguir nuestro producto final, vamos a organizarnos muy bien paso a paso. Aquí tenéis una propuesta de organización de tareas:</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779226413494-nb9t4diz5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas recomendadas</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas recomendadas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Herramientas recomendadas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779226413494-nb9t4diz5</odePageId>
+      <odeBlockId>block-1779226430178-1q5nthpc2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779226413494-nb9t4diz5</odePageId>
+          <odeBlockId>block-1779226430178-1q5nthpc2</odeBlockId>
+          <odeIdeviceId>idevice-1779226430170-4jlv3393o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #236fa1;">PARA EL ALUMNADO: </span></p>
+<p>En los siguientes enlaces encontrarás un <a href="https://www.symbaloo.com/shared/AAAAAR2JEIsAA41-5Eb8Fg==" title="">Simbaloo </a>con muchas herramientas y recursos que te ayudarán a aprender y a preparar el trabajo final. Podrás ver vídeos, juegos, actividades y páginas interesantes para investigar sobre el agua en la Tierra. Utiliza estos recursos para descubrir cosas nuevas y completar tu presentación en grupo. ¡Explora, aprende y diviértete mientras trabajas!</p>
+<p><span style="color: #236fa1;">PARA EL PROFESORADO:</span></p>
+<p>A continuación, se facilita un <a href="https://padlet.com/jtorrod303/las-herramientas-de-mis-clases-w8ifdcpqaiyhqlsz" title="">Padlet </a>que recoge una selección de herramientas digitales de uso habitual para el profesorado. Este espacio pretende servir como repositorio práctico de recursos que pueden apoyar tanto la planificación como el desarrollo de situaciones de aprendizaje, favoreciendo la integración de metodologías activas y el uso pedagógico de la tecnología en el aula.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779226430170-4jlv3393o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #236fa1;\">PARA EL ALUMNADO: </span></p>\n<p>En los siguientes enlaces encontrarás un <a href=\"https://www.symbaloo.com/shared/AAAAAR2JEIsAA41-5Eb8Fg==\" title=\"\">Simbaloo </a>con muchas herramientas y recursos que te ayudarán a aprender y a preparar el trabajo final. Podrás ver vídeos, juegos, actividades y páginas interesantes para investigar sobre el agua en la Tierra. Utiliza estos recursos para descubrir cosas nuevas y completar tu presentación en grupo. ¡Explora, aprende y diviértete mientras trabajas!</p>\n<p><span style=\"color: #236fa1;\">PARA EL PROFESORADO:</span></p>\n<p>A continuación, se facilita un <a href=\"https://padlet.com/jtorrod303/las-herramientas-de-mis-clases-w8ifdcpqaiyhqlsz\" title=\"\">Padlet </a>que recoge una selección de herramientas digitales de uso habitual para el profesorado. Este espacio pretende servir como repositorio práctico de recursos que pueden apoyar tanto la planificación como el desarrollo de situaciones de aprendizaje, favoreciendo la integración de metodologías activas y el uso pedagógico de la tecnología en el aula.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779226629881-43ozndyzy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779226629881-43ozndyzy</odePageId>
+      <odeBlockId>block-1779226637239-7rq950guh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779226629881-43ozndyzy</odePageId>
+          <odeBlockId>block-1779226637239-7rq950guh</odeBlockId>
+          <odeIdeviceId>idevice-1779226637237-e57hhmmu2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #236fa1;">EVALUACIÓN DE LA EXPOSICIÓN ORAL (LISTA DE COTEJO):</span></p>
+<p><span style="color: #236fa1;"><img src="{{context_path}}/content/resources/mceclip1.png" /></span></p>
+<p><span style="color: #236fa1;">EVALUACIÓN DE LA PRESENTACIÓN CREADA EN CANVA (RÚBRICA):</span></p>
+<p><span style="color: #236fa1;"><img src="{{context_path}}/content/resources/mceclip2.png" /></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779226637237-e57hhmmu2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #236fa1;\">EVALUACIÓN DE LA EXPOSICIÓN ORAL (LISTA DE COTEJO):</span></p>\n<p><span style=\"color: #236fa1;\"><img src=\"{{context_path}}/content/resources/mceclip1.png\" /></span></p>\n<p><span style=\"color: #236fa1;\">EVALUACIÓN DE LA PRESENTACIÓN CREADA EN CANVA (RÚBRICA):</span></p>\n<p><span style=\"color: #236fa1;\"><img src=\"{{context_path}}/content/resources/mceclip2.png\" /></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
